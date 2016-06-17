@@ -2,7 +2,7 @@
 
 * Screen To Gif (こっちのほうが使いやすい？)
 
-参照ページ : http://aviutl.info/screen-to-gif/
+参照ページ : http://aviutl.info/screen-to-gif/  
 参照ページ : http://nelog.jp/screen-to-gif
 
 * LICEcap
