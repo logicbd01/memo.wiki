@@ -30,110 +30,110 @@ pw : alphacmc
 
 <変更前>
 
-> \# gitlab_rails['ldap_enabled'] = false  
-> \# gitlab_rails['ldap_servers'] = YAML.load <<-'EOS' # remember to close this block with 'EOS' below  
-> \#   main: # 'main' is the GitLab 'provider ID' of this LDAP server  
-> \#     label: 'LDAP'  
-> \#     host: '_your_ldap_server'  
-> \#     port: 389  
-> \#     uid: 'sAMAccountName'  
-> \#     method: 'plain' # "tls" or "ssl" or "plain"  
-> \#     bind_dn: '_the_full_dn_of_the_user_you_will_bind_with'  
-> \#     password: '_the_password_of_the_bind_user'  
-> \#     active_directory: true  
-> \#     allow_username_or_email_login: false  
-> \#     block_auto_created_users: false  
-> \#     base: ''  
-> \#     user_filter: ''  
-> \#     attributes:  
-> \#       username: ['uid', 'userid', 'sAMAccountName']  
-> \#       email:    ['mail', 'email', 'userPrincipalName']  
-> \#       name:       'cn'  
-> \#       first_name: 'givenName'  
-> \#       last_name:  'sn'  
-> \#     ## EE only  
-> \#     group_base: ''  
-> \#     admin_group: ''  
-> \#     sync_ssh_keys: false  
-> \#  
-> \#   secondary: # 'secondary' is the GitLab 'provider ID' of second LDAP server  
-> \#     label: 'LDAP'  
-> \#     host: '_your_ldap_server'  
-> \#     port: 389  
-> \#     uid: 'sAMAccountName'  
-> \#     method: 'plain' # "tls" or "ssl" or "plain"  
-> \#     bind_dn: '_the_full_dn_of_the_user_you_will_bind_with'  
-> \#     password: '_the_password_of_the_bind_user'  
-> \#     active_directory: true  
-> \#     allow_username_or_email_login: false  
-> \#     block_auto_created_users: false  
-> \#     base: ''  
-> \#     user_filter: ''  
-> \#     attributes:  
-> \#       username: ['uid', 'userid', 'sAMAccountName']  
-> \#       email:    ['mail', 'email', 'userPrincipalName']  
-> \#       name:       'cn'  
-> \#       first_name: 'givenName'  
-> \#       last_name:  'sn'  
-> \#     ## EE only  
-> \#     group_base: ''  
-> \#     admin_group: ''  
-> \#     sync_ssh_keys: false  
-> \# EOS  
+    \# gitlab_rails['ldap_enabled'] = false  
+    \# gitlab_rails['ldap_servers'] = YAML.load <<-'EOS' # remember to close this block with 'EOS' below  
+    \#   main: # 'main' is the GitLab 'provider ID' of this LDAP server  
+    \#     label: 'LDAP'  
+    \#     host: '_your_ldap_server'  
+    \#     port: 389  
+    \#     uid: 'sAMAccountName'  
+    \#     method: 'plain' # "tls" or "ssl" or "plain"  
+    \#     bind_dn: '_the_full_dn_of_the_user_you_will_bind_with'  
+    \#     password: '_the_password_of_the_bind_user'  
+    \#     active_directory: true  
+    \#     allow_username_or_email_login: false  
+    \#     block_auto_created_users: false  
+    \#     base: ''  
+    \#     user_filter: ''  
+    \#     attributes:  
+    \#       username: ['uid', 'userid', 'sAMAccountName']  
+    \#       email:    ['mail', 'email', 'userPrincipalName']  
+    \#       name:       'cn'  
+    \#       first_name: 'givenName'  
+    \#       last_name:  'sn'  
+    \#     ## EE only  
+    \#     group_base: ''  
+    \#     admin_group: ''  
+    \#     sync_ssh_keys: false  
+    \#  
+    \#   secondary: # 'secondary' is the GitLab 'provider ID' of second LDAP server  
+    \#     label: 'LDAP'  
+    \#     host: '_your_ldap_server'  
+    \#     port: 389  
+    \#     uid: 'sAMAccountName'  
+    \#     method: 'plain' # "tls" or "ssl" or "plain"  
+    \#     bind_dn: '_the_full_dn_of_the_user_you_will_bind_with'  
+    \#     password: '_the_password_of_the_bind_user'  
+    \#     active_directory: true  
+    \#     allow_username_or_email_login: false  
+    \#     block_auto_created_users: false  
+    \#     base: ''  
+    \#     user_filter: ''  
+    \#     attributes:  
+    \#       username: ['uid', 'userid', 'sAMAccountName']  
+    \#       email:    ['mail', 'email', 'userPrincipalName']  
+    \#       name:       'cn'  
+    \#       first_name: 'givenName'  
+    \#       last_name:  'sn'  
+    \#     ## EE only  
+    \#     group_base: ''  
+    \#     admin_group: ''  
+    \#     sync_ssh_keys: false  
+    \# EOS  
 
 <変更後>  
 一番下のEOSの行のコメントを外すのを忘れないようにする
 
-> gitlab_rails['ldap_enabled'] = true  
-> gitlab_rails['ldap_servers'] = YAML.load <<-'EOS' # remember to close this block with 'EOS' below  
->   main: # 'main' is the GitLab 'provider ID' of this LDAP server  
->     label: 'LDAP'  
->     host: 'xx.xx.xx.xx'  
->     port: 389  
->     uid: 'sAMAccountName'  
->     method: 'plain' # "tls" or "ssl" or "plain"  
->     bind_dn: 'xxxx@xxxx.xxxx.xxxx'  
->     password: 'xxxx'  
->     active_directory: true  
->     allow_username_or_email_login: false  
->     block_auto_created_users: false  
->     base: 'ou=xxxx,dc=xxxx,dc=xxxx,dc=xxxx'  
->     user_filter: ''  
-> \#     attributes:  
-> \#       username: ['uid', 'userid', 'sAMAccountName']  
-> \#       email:    ['mail', 'email', 'userPrincipalName']  
-> \#       name:       'cn'  
-> \#       first_name: 'givenName'  
-> \#       last_name:  'sn'  
-> \#     ## EE only  
-> \#     group_base: ''  
-> \#     admin_group: ''  
-> \#     sync_ssh_keys: false  
-> \#  
-> \#   secondary: # 'secondary' is the GitLab 'provider ID' of second LDAP server  
-> \#     label: 'LDAP'  
-> \#     host: '_your_ldap_server'  
-> \#     port: 389  
-> \#     uid: 'sAMAccountName'  
-> \#     method: 'plain' # "tls" or "ssl" or "plain"  
-> \#     bind_dn: '_the_full_dn_of_the_user_you_will_bind_with'  
-> \#     password: '_the_password_of_the_bind_user'  
-> \#     active_directory: true  
-> \#     allow_username_or_email_login: false  
-> \#     block_auto_created_users: false  
-> \#     base: ''  
-> \#     user_filter: ''  
-> \#     attributes:  
-> \#       username: ['uid', 'userid', 'sAMAccountName']  
-> \#       email:    ['mail', 'email', 'userPrincipalName']  
-> \#       name:       'cn'  
-> \#       first_name: 'givenName'  
-> \#       last_name:  'sn'  
-> \#     ## EE only  
-> \#     group_base: ''  
-> \#     admin_group: ''  
-> \#     sync_ssh_keys: false  
-> EOS  
+    gitlab_rails['ldap_enabled'] = true  
+    gitlab_rails['ldap_servers'] = YAML.load <<-'EOS' # remember to close this block with 'EOS' below  
+      main: # 'main' is the GitLab 'provider ID' of this LDAP server  
+        label: 'LDAP'  
+        host: 'xx.xx.xx.xx'  
+        port: 389  
+        uid: 'sAMAccountName'  
+        method: 'plain' # "tls" or "ssl" or "plain"  
+        bind_dn: 'xxxx@xxxx.xxxx.xxxx'  
+        password: 'xxxx'  
+        active_directory: true  
+        allow_username_or_email_login: false  
+        block_auto_created_users: false  
+        base: 'ou=xxxx,dc=xxxx,dc=xxxx,dc=xxxx'  
+        user_filter: ''  
+    \#     attributes:  
+    \#       username: ['uid', 'userid', 'sAMAccountName']  
+    \#       email:    ['mail', 'email', 'userPrincipalName']  
+    \#       name:       'cn'  
+    \#       first_name: 'givenName'  
+    \#       last_name:  'sn'  
+    \#     ## EE only  
+    \#     group_base: ''  
+    \#     admin_group: ''  
+    \#     sync_ssh_keys: false  
+    \#  
+    \#   secondary: # 'secondary' is the GitLab 'provider ID' of second LDAP server  
+    \#     label: 'LDAP'  
+    \#     host: '_your_ldap_server'  
+    \#     port: 389  
+    \#     uid: 'sAMAccountName'  
+    \#     method: 'plain' # "tls" or "ssl" or "plain"  
+    \#     bind_dn: '_the_full_dn_of_the_user_you_will_bind_with'  
+    \#     password: '_the_password_of_the_bind_user'  
+    \#     active_directory: true  
+    \#     allow_username_or_email_login: false  
+    \#     block_auto_created_users: false  
+    \#     base: ''  
+    \#     user_filter: ''  
+    \#     attributes:  
+    \#       username: ['uid', 'userid', 'sAMAccountName']  
+    \#       email:    ['mail', 'email', 'userPrincipalName']  
+    \#       name:       'cn'  
+    \#       first_name: 'givenName'  
+    \#       last_name:  'sn'  
+    \#     ## EE only  
+    \#     group_base: ''  
+    \#     admin_group: ''  
+    \#     sync_ssh_keys: false  
+    EOS  
 
 6. 設定変更の反映  
 以下のコマンドを実行。GitLabが起動している状態で実行しないとエラーになるので注意！
