@@ -1,5 +1,11 @@
 # Eclipse でgitを使う
 
+## この内容は
+
+下記の説明動画の補助テキストです。
+
+https://github.com/logicbd01/memo/blob/master/git.operation.mp4
+
 ## 環境
 
 |AP|バージョン|
