@@ -1,4 +1,4 @@
-最近のSpringにそろそろ慣れておこうということで、ちょこっと勉強
+最近のSpringにそろそろ慣れておこうということで、ちょこっと勉強  
 資料として「Terasoluna Server Framework for Java 5.x」のものがよくまとまっているとの話だったので、それを参考にすることにする
 
 ## Terasoluna Server Framework for Java 5.x を触る
