@@ -1,5 +1,3 @@
-# 最近のSpingを触る (SpringFramework 4.2, SpringMVC 4.2)
-
 最近のSpringにそろそろ慣れておこうということで、ちょこっと勉強
 資料として「Terasoluna Server Framework for Java 5.x」のものがよくまとまっているとの話だったので、それを参考にすることにする
 
