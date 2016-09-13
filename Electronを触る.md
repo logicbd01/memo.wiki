@@ -6,3 +6,11 @@ http://qiita.com/kzs-sgw@github/items/4f5b86603a76f269797e
 # 入門
 
 https://ics.media/tutorial-electron
+
+# その他
+
+## SublimeText3 に TypeScript プラグインを入れる
+
+https://github.com/Microsoft/TypeScript-Sublime-Plugin
+
+http://pastelinc.hatenablog.com/entry/2015/12/21/005005
