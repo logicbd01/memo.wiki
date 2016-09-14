@@ -7,6 +7,10 @@ http://qiita.com/kzs-sgw@github/items/4f5b86603a76f269797e
 
 https://ics.media/tutorial-electron
 
+# node.js の実行
+
+> node アプリ名
+
 # TypeScript のコンパイルコマンド
 
 > tsc コンパイル対象 --module モジュール名
